@@ -140,4 +140,6 @@ CMakeFiles/Game.dir/MainGame.cpp.o: \
  /usr/include/c++/16/bits/stl_vector.h \
  /usr/include/c++/16/bits/stl_bvector.h \
  /usr/include/c++/16/bits/vector.tcc \
- /home/gks/Documents/BallGameSDL/Game/sources/BallGame/headers/Bucket.h
+ /home/gks/Documents/BallGameSDL/Game/sources/BallGame/headers/Bucket.h \
+ /home/gks/Documents/BallGameSDL/Game/sources/BallGame/headers/Ball.h \
+ /home/gks/Documents/BallGameSDL/Game/sources/BallGame/headers/Powerup.h

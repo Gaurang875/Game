@@ -141,6 +141,8 @@ CMakeFiles/Game.dir/sources/BallGame/Main.cpp.o: \
  /usr/include/c++/16/bits/stl_bvector.h \
  /usr/include/c++/16/bits/vector.tcc \
  /home/gks/Documents/BallGameSDL/Game/sources/BallGame/headers/Bucket.h \
+ /home/gks/Documents/BallGameSDL/Game/sources/BallGame/headers/Ball.h \
+ /home/gks/Documents/BallGameSDL/Game/sources/BallGame/headers/Powerup.h \
  /usr/include/c++/16/cmath /usr/include/math.h \
  /usr/include/bits/math-vector.h /usr/include/bits/libm-simd-decl-stubs.h \
  /usr/include/bits/flt-eval-method.h /usr/include/bits/fp-logb.h \

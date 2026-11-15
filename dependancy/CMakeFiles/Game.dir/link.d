@@ -5,6 +5,8 @@ Game: \
   CMakeFiles/Game.dir/MainGame.cpp.o \
   CMakeFiles/Game.dir/sources/BallGame/Main.cpp.o \
   CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.o \
+  CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o \
+  CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o \
   /usr/lib64/libSDL3.so.0.4.20 \
   /usr/lib/gcc/x86_64-redhat-linux/16/libstdc++.so \
   /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/libm.so \
@@ -52,6 +54,10 @@ CMakeFiles/Game.dir/MainGame.cpp.o:
 CMakeFiles/Game.dir/sources/BallGame/Main.cpp.o:
 
 CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.o:
+
+CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o:
+
+CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o:
 
 /usr/lib64/libSDL3.so.0.4.20:
 

@@ -4,8 +4,12 @@ file(REMOVE_RECURSE
   "CMakeFiles/Game.dir/MainGame.cpp.o.d"
   "CMakeFiles/Game.dir/sources/BallGame/Main.cpp.o"
   "CMakeFiles/Game.dir/sources/BallGame/Main.cpp.o.d"
+  "CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o"
+  "CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o.d"
   "CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.o"
   "CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.o.d"
+  "CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o"
+  "CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o.d"
   "Game"
   "Game.pdb"
 )

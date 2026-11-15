@@ -114,11 +114,41 @@ CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/gks/Documents/BallGameSDL/Game/sources/BallGame/files/Bucket.cpp -o CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.s
 
+CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o: CMakeFiles/Game.dir/flags.make
+CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o: /home/gks/Documents/BallGameSDL/Game/sources/BallGame/files/Ball.cpp
+CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o: CMakeFiles/Game.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/gks/Documents/BallGameSDL/Game/dependancy/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o -MF CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o.d -o CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o -c /home/gks/Documents/BallGameSDL/Game/sources/BallGame/files/Ball.cpp
+
+CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/gks/Documents/BallGameSDL/Game/sources/BallGame/files/Ball.cpp > CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.i
+
+CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/gks/Documents/BallGameSDL/Game/sources/BallGame/files/Ball.cpp -o CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.s
+
+CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o: CMakeFiles/Game.dir/flags.make
+CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o: /home/gks/Documents/BallGameSDL/Game/sources/BallGame/files/Powerup.cpp
+CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o: CMakeFiles/Game.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/gks/Documents/BallGameSDL/Game/dependancy/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o -MF CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o.d -o CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o -c /home/gks/Documents/BallGameSDL/Game/sources/BallGame/files/Powerup.cpp
+
+CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/gks/Documents/BallGameSDL/Game/sources/BallGame/files/Powerup.cpp > CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.i
+
+CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/gks/Documents/BallGameSDL/Game/sources/BallGame/files/Powerup.cpp -o CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.s
+
 # Object files for target Game
 Game_OBJECTS = \
 "CMakeFiles/Game.dir/MainGame.cpp.o" \
 "CMakeFiles/Game.dir/sources/BallGame/Main.cpp.o" \
-"CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.o"
+"CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.o" \
+"CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o" \
+"CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o"
 
 # External object files for target Game
 Game_EXTERNAL_OBJECTS =
@@ -126,11 +156,13 @@ Game_EXTERNAL_OBJECTS =
 Game: CMakeFiles/Game.dir/MainGame.cpp.o
 Game: CMakeFiles/Game.dir/sources/BallGame/Main.cpp.o
 Game: CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.o
+Game: CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o
+Game: CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o
 Game: CMakeFiles/Game.dir/build.make
 Game: CMakeFiles/Game.dir/compiler_depend.ts
 Game: /usr/lib64/libSDL3.so.0.4.20
 Game: CMakeFiles/Game.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/gks/Documents/BallGameSDL/Game/dependancy/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable Game"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/gks/Documents/BallGameSDL/Game/dependancy/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable Game"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/Game.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
