@@ -1,7 +1,7 @@
 CMakeFiles/Game.dir/sources/BallGame/Main.cpp.o: \
- /home/gks/Documents/BallGameSDL/Game/sources/BallGame/Main.cpp \
+ /home/floppybaka/Documents/Projects/Game/Game/sources/BallGame/Main.cpp \
  /usr/include/stdc-predef.h \
- /home/gks/Documents/BallGameSDL/Game/sources/BallGame/Main.h \
+ /home/floppybaka/Documents/Projects/Game/Game/sources/BallGame/Main.h \
  /usr/include/SDL3/SDL.h /usr/include/SDL3/SDL_stdinc.h \
  /usr/include/SDL3/SDL_platform_defines.h \
  /usr/lib/gcc/x86_64-redhat-linux/16/include/stdarg.h \
@@ -140,7 +140,7 @@ CMakeFiles/Game.dir/sources/BallGame/Main.cpp.o: \
  /usr/include/c++/16/bits/stl_vector.h \
  /usr/include/c++/16/bits/stl_bvector.h \
  /usr/include/c++/16/bits/vector.tcc \
- /home/gks/Documents/BallGameSDL/Game/sources/BallGame/headers/Bucket.h \
+ /home/floppybaka/Documents/Projects/Game/Game/sources/BallGame/headers/Bucket.h \
  /usr/include/c++/16/cmath /usr/include/math.h \
  /usr/include/bits/math-vector.h /usr/include/bits/libm-simd-decl-stubs.h \
  /usr/include/bits/flt-eval-method.h /usr/include/bits/fp-logb.h \

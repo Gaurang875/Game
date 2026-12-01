@@ -1,7 +1,7 @@
 CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.o: \
- /home/gks/Documents/BallGameSDL/Game/sources/BallGame/files/Bucket.cpp \
+ /home/floppybaka/Documents/Projects/Game/Game/sources/BallGame/files/Bucket.cpp \
  /usr/include/stdc-predef.h \
- /home/gks/Documents/BallGameSDL/Game/sources/BallGame/headers/Bucket.h \
+ /home/floppybaka/Documents/Projects/Game/Game/sources/BallGame/headers/Bucket.h \
  /usr/include/SDL3/SDL.h /usr/include/SDL3/SDL_stdinc.h \
  /usr/include/SDL3/SDL_platform_defines.h \
  /usr/lib/gcc/x86_64-redhat-linux/16/include/stdarg.h \

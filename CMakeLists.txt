@@ -5,7 +5,7 @@ include_directories(sources/BallGame
 	sources/BallGame/headers
 )
 #creating the game target executable
-add_executable(Game 
+add_executable(Main 
 	MainGame.cpp
 	sources/BallGame/Main.cpp
 	sources/BallGame/files/Bucket.cpp
@@ -13,4 +13,4 @@ add_executable(Game
 
 #Linking the SDL3 library
 find_package(SDL3 REQUIRED CONFIG)
-target_link_libraries(Game PRIVATE SDL3::SDL3)
+target_link_libraries(Main PRIVATE SDL3::SDL3)

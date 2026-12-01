@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/gks/Documents/BallGameSDL/Game
+CMAKE_SOURCE_DIR = /home/floppybaka/Documents/Projects/Game/Game
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/gks/Documents/BallGameSDL/Game/dependancy
+CMAKE_BINARY_DIR = /home/floppybaka/Documents/Projects/Game/Game/dependancy
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/gks/Documents/BallGameSDL/Game/dependancy/CMakeFiles /home/gks/Documents/BallGameSDL/Game/dependancy//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/floppybaka/Documents/Projects/Game/Game/dependancy/CMakeFiles /home/floppybaka/Documents/Projects/Game/Game/dependancy//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/gks/Documents/BallGameSDL/Game/dependancy/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/floppybaka/Documents/Projects/Game/Game/dependancy/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -117,24 +117,24 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named Game
+# Target rules for targets named Main
 
 # Build rule for target.
-Game: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 Game
-.PHONY : Game
+Main: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 Main
+.PHONY : Main
 
 # fast build rule for target.
-Game/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/build
-.PHONY : Game/fast
+Main/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Main.dir/build.make CMakeFiles/Main.dir/build
+.PHONY : Main/fast
 
 MainGame.o: MainGame.cpp.o
 .PHONY : MainGame.o
 
 # target to build an object file
 MainGame.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/MainGame.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Main.dir/build.make CMakeFiles/Main.dir/MainGame.cpp.o
 .PHONY : MainGame.cpp.o
 
 MainGame.i: MainGame.cpp.i
@@ -142,7 +142,7 @@ MainGame.i: MainGame.cpp.i
 
 # target to preprocess a source file
 MainGame.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/MainGame.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Main.dir/build.make CMakeFiles/Main.dir/MainGame.cpp.i
 .PHONY : MainGame.cpp.i
 
 MainGame.s: MainGame.cpp.s
@@ -150,7 +150,7 @@ MainGame.s: MainGame.cpp.s
 
 # target to generate assembly for a file
 MainGame.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/MainGame.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Main.dir/build.make CMakeFiles/Main.dir/MainGame.cpp.s
 .PHONY : MainGame.cpp.s
 
 sources/BallGame/Main.o: sources/BallGame/Main.cpp.o
@@ -158,7 +158,7 @@ sources/BallGame/Main.o: sources/BallGame/Main.cpp.o
 
 # target to build an object file
 sources/BallGame/Main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/sources/BallGame/Main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Main.dir/build.make CMakeFiles/Main.dir/sources/BallGame/Main.cpp.o
 .PHONY : sources/BallGame/Main.cpp.o
 
 sources/BallGame/Main.i: sources/BallGame/Main.cpp.i
@@ -166,7 +166,7 @@ sources/BallGame/Main.i: sources/BallGame/Main.cpp.i
 
 # target to preprocess a source file
 sources/BallGame/Main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/sources/BallGame/Main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Main.dir/build.make CMakeFiles/Main.dir/sources/BallGame/Main.cpp.i
 .PHONY : sources/BallGame/Main.cpp.i
 
 sources/BallGame/Main.s: sources/BallGame/Main.cpp.s
@@ -174,7 +174,7 @@ sources/BallGame/Main.s: sources/BallGame/Main.cpp.s
 
 # target to generate assembly for a file
 sources/BallGame/Main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/sources/BallGame/Main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Main.dir/build.make CMakeFiles/Main.dir/sources/BallGame/Main.cpp.s
 .PHONY : sources/BallGame/Main.cpp.s
 
 sources/BallGame/files/Bucket.o: sources/BallGame/files/Bucket.cpp.o
@@ -182,7 +182,7 @@ sources/BallGame/files/Bucket.o: sources/BallGame/files/Bucket.cpp.o
 
 # target to build an object file
 sources/BallGame/files/Bucket.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Main.dir/build.make CMakeFiles/Main.dir/sources/BallGame/files/Bucket.cpp.o
 .PHONY : sources/BallGame/files/Bucket.cpp.o
 
 sources/BallGame/files/Bucket.i: sources/BallGame/files/Bucket.cpp.i
@@ -190,7 +190,7 @@ sources/BallGame/files/Bucket.i: sources/BallGame/files/Bucket.cpp.i
 
 # target to preprocess a source file
 sources/BallGame/files/Bucket.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Main.dir/build.make CMakeFiles/Main.dir/sources/BallGame/files/Bucket.cpp.i
 .PHONY : sources/BallGame/files/Bucket.cpp.i
 
 sources/BallGame/files/Bucket.s: sources/BallGame/files/Bucket.cpp.s
@@ -198,7 +198,7 @@ sources/BallGame/files/Bucket.s: sources/BallGame/files/Bucket.cpp.s
 
 # target to generate assembly for a file
 sources/BallGame/files/Bucket.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/sources/BallGame/files/Bucket.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Main.dir/build.make CMakeFiles/Main.dir/sources/BallGame/files/Bucket.cpp.s
 .PHONY : sources/BallGame/files/Bucket.cpp.s
 
 # Help Target
@@ -209,7 +209,7 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... Game"
+	@echo "... Main"
 	@echo "... MainGame.o"
 	@echo "... MainGame.i"
 	@echo "... MainGame.s"
