@@ -177,6 +177,30 @@ sources/BallGame/Main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Main.dir/build.make CMakeFiles/Main.dir/sources/BallGame/Main.cpp.s
 .PHONY : sources/BallGame/Main.cpp.s
 
+sources/BallGame/files/Ball.o: sources/BallGame/files/Ball.cpp.o
+.PHONY : sources/BallGame/files/Ball.o
+
+# target to build an object file
+sources/BallGame/files/Ball.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.o
+.PHONY : sources/BallGame/files/Ball.cpp.o
+
+sources/BallGame/files/Ball.i: sources/BallGame/files/Ball.cpp.i
+.PHONY : sources/BallGame/files/Ball.i
+
+# target to preprocess a source file
+sources/BallGame/files/Ball.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.i
+.PHONY : sources/BallGame/files/Ball.cpp.i
+
+sources/BallGame/files/Ball.s: sources/BallGame/files/Ball.cpp.s
+.PHONY : sources/BallGame/files/Ball.s
+
+# target to generate assembly for a file
+sources/BallGame/files/Ball.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/sources/BallGame/files/Ball.cpp.s
+.PHONY : sources/BallGame/files/Ball.cpp.s
+
 sources/BallGame/files/Bucket.o: sources/BallGame/files/Bucket.cpp.o
 .PHONY : sources/BallGame/files/Bucket.o
 
@@ -201,6 +225,30 @@ sources/BallGame/files/Bucket.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Main.dir/build.make CMakeFiles/Main.dir/sources/BallGame/files/Bucket.cpp.s
 .PHONY : sources/BallGame/files/Bucket.cpp.s
 
+sources/BallGame/files/Powerup.o: sources/BallGame/files/Powerup.cpp.o
+.PHONY : sources/BallGame/files/Powerup.o
+
+# target to build an object file
+sources/BallGame/files/Powerup.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.o
+.PHONY : sources/BallGame/files/Powerup.cpp.o
+
+sources/BallGame/files/Powerup.i: sources/BallGame/files/Powerup.cpp.i
+.PHONY : sources/BallGame/files/Powerup.i
+
+# target to preprocess a source file
+sources/BallGame/files/Powerup.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.i
+.PHONY : sources/BallGame/files/Powerup.cpp.i
+
+sources/BallGame/files/Powerup.s: sources/BallGame/files/Powerup.cpp.s
+.PHONY : sources/BallGame/files/Powerup.s
+
+# target to generate assembly for a file
+sources/BallGame/files/Powerup.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Game.dir/build.make CMakeFiles/Game.dir/sources/BallGame/files/Powerup.cpp.s
+.PHONY : sources/BallGame/files/Powerup.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -216,9 +264,15 @@ help:
 	@echo "... sources/BallGame/Main.o"
 	@echo "... sources/BallGame/Main.i"
 	@echo "... sources/BallGame/Main.s"
+	@echo "... sources/BallGame/files/Ball.o"
+	@echo "... sources/BallGame/files/Ball.i"
+	@echo "... sources/BallGame/files/Ball.s"
 	@echo "... sources/BallGame/files/Bucket.o"
 	@echo "... sources/BallGame/files/Bucket.i"
 	@echo "... sources/BallGame/files/Bucket.s"
+	@echo "... sources/BallGame/files/Powerup.o"
+	@echo "... sources/BallGame/files/Powerup.i"
+	@echo "... sources/BallGame/files/Powerup.s"
 .PHONY : help
 
 

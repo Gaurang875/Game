@@ -9,6 +9,8 @@ add_executable(Main
 	MainGame.cpp
 	sources/BallGame/Main.cpp
 	sources/BallGame/files/Bucket.cpp
+	sources/BallGame/files/Ball.cpp
+	sources/BallGame/files/Powerup.cpp
 )
 
 #Linking the SDL3 library
