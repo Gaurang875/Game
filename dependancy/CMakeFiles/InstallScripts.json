@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"/home/gks/Documents/BallGameSDL/Game/dependancy/cmake_install.cmake"
+		"/home/floppybaka/Documents/Projects/Game/Game/dependancy/cmake_install.cmake"
 	],
 	"Parallel" : false
 }
